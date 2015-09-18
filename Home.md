@@ -1,4 +1,4 @@
-Welcome to the DestinyClanTracker wiki!
+# Welcome to the DestinyClanTracker wiki!
 
 The Projects goal is to utilize the Bungie Destiny API to pull clan data.
 
